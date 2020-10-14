@@ -1,0 +1,23 @@
+# POST-EXECUTION
+_You, will be brought to this form._
+
+![](https://github.com/Dev913/DBCreator/blob/main/Images/DBC.png)
+
+_You, will have six tabs on the top._
+
+![](https://github.com/Dev913/DBCreator/blob/main/Images/DBC%20(2).png)
+
+* New, is going to be your starter tab.
+* People, is going to be your people tab. The ones you already documented into your system using DBC.
+* Refresh people, is in the name. It will proceed to refresh your people tab.
+* Reset settings, is in the name. It will reset your settings. Keep in mind it will not delete your files.
+* About, is just to refresh your knowledge of whom the developer is.
+* Updates, is in the name. It will update the program.
+
+_You then will see a button inside a panel._
+
+![](https://github.com/Dev913/DBCreator/blob/main/Images/DBC%20(3).png)
+
+That button is actually used for the creation of a folder that has the persons record data in the file that goes into the folder. 
+
+> The record can be created by clicking on the "new" tab then clicking the "People DB" sub-tab.

@@ -18,6 +18,8 @@ _You then will see 2 buttons inside a panel, a clickable picture box._
 
 ![](https://github.com/Dev913/DBCreator/blob/main/Images/DBC%20(6).png)
 
-That bottom button is actually used for the creation of a folder that has the persons record data in the file that goes into the folder. 
+_That bottom button is actually used for the creation of a folder that has the persons record data in the file that goes into the folder._
+
+_The picture box element is actually for adding a picture of the POI into the screenshot portion of that form. Soon though the picture will be added into the folder you created by clicking the bottom button._
 
 > The record can be created by clicking on the "new" tab then clicking the "People DB" sub-tab.

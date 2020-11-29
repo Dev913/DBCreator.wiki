@@ -18,6 +18,6 @@ _You then will see 2 buttons inside a panel, a clickable picture box._
 
 ![](https://github.com/Dev913/DBCreator/blob/main/Images/DBC%20(6).png)
 
-That button is actually used for the creation of a folder that has the persons record data in the file that goes into the folder. 
+That bottom button is actually used for the creation of a folder that has the persons record data in the file that goes into the folder. 
 
 > The record can be created by clicking on the "new" tab then clicking the "People DB" sub-tab.

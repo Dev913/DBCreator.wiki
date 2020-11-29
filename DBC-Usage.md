@@ -14,9 +14,9 @@ _You, will have six tabs on the top._
 * About, is just to refresh your knowledge of whom the developer is.
 * Updates, is in the name. It will update the program.
 
-_You then will see a button inside a panel._
+_You then will see 2 buttons inside a panel._
 
-![](https://github.com/Dev913/DBCreator/blob/main/Images/DBC%20(3).png)
+![](https://github.com/Dev913/DBCreator/blob/main/Images/DBC%20(4).png)
 
 That button is actually used for the creation of a folder that has the persons record data in the file that goes into the folder. 
 

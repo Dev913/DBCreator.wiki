@@ -23,3 +23,6 @@ _That bottom button is actually used for the creation of a folder that has the p
 _The picture box element is actually for adding a picture of the POI into the screenshot portion of that form. Soon though the picture will be added into the folder you created by clicking the bottom button._
 
 > The record can be created by clicking on the "new" tab then clicking the "People DB" sub-tab.
+
+# TRAFFIC DB
+This section will be coming soon. I am just depressed right now.

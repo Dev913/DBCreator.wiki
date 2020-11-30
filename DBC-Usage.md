@@ -25,4 +25,6 @@ _The picture box element is actually for adding a picture of the POI into the sc
 > The record can be created by clicking on the "new" tab then clicking the "People DB" sub-tab.
 
 # TRAFFIC DB
-This section will be coming soon. I am just depressed right now.
+_To access the traffic db form. Proceed to the new tab and click on "Traffic DB"._
+
+![](https://github.com/Dev913/DBCreator/blob/main/Images/DBC%20(7).png)

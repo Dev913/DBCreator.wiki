@@ -12,7 +12,7 @@ _You, will have six tabs on the top._
 * Refresh people, is in the name. It will proceed to refresh your people tab.
 * Reset settings, is in the name. It will reset your settings. Keep in mind it will not delete your files.
 * About, is just to refresh your knowledge of whom the developer is.
-* Updates, is in the name. It will update the program.
+* Updates, is in the name. It will ask if you want to see if there are updates. It will take you to the webpage for download.
 
 _You then will see 2 buttons inside a panel, a clickable picture box._
 
